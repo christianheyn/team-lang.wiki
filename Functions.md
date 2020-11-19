@@ -57,3 +57,15 @@ And also with types
 ```team
 (map {(x) (Number Number) (+ x 1)} [1 2 3])
 ```
+
+## Partial application
+
+```team
+{add ((x)(y)) (+ x y)}
+
+(fun add3 (add 3))
+(add3 5)    # => 8
+
+((add 3) 5) # => 8
+(add 3 5)   # => 8
+```
