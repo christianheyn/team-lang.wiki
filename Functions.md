@@ -61,7 +61,7 @@ And also with types
 ## Partial application
 
 ```team
-{add ((x)(y)) (+ x y)}
+{add (x ; y) (+ x y)}
 
 (fun add3 (add 3))
 (add3 5)    # => 8
