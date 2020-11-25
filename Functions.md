@@ -69,3 +69,10 @@ And also with types
 ((add 3) 5) # => 8
 (add 3 5)   # => 8
 ```
+
+## Destructuring KeyLists
+```team
+{add ([:x :y]) (+ x y)}
+
+(add [3 5]) # => 3
+```
